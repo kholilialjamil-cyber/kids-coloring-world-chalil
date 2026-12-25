@@ -1,0 +1,6 @@
+{
+  "name": "Kids Coloring World",
+  "description": "Warnai Dunia Imajinasi dan Kreativitasmu! Game mewarnai digital interaktif berbasis SVG dengan AI Coloring Book Generator untuk anak usia 3–10 tahun.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
